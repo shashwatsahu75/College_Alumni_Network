@@ -6,16 +6,7 @@
 
 A full-stack MERN application that connects **Students**, **Alumni**, and **Administrators** through mentorship, networking, career opportunities, and community engagement.
 
----
 
-###  Developed By
-
-**Debosmita Mukhopadhyay**  
-**Shashwat Sahu**  
-**Shubham Sagar**  
-**Tasleemuddin MD**
-
----
 
 **Technology Stack**
 
@@ -290,6 +281,8 @@ This project helped us gain hands-on experience with:
 #  Contact
 
 **GitHub Repository**
+
+https://github.com/shashwatsahu75/College_Alumni_Network
 
 
 ---
