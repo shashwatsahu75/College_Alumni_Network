@@ -291,7 +291,6 @@ This project helped us gain hands-on experience with:
 
 **GitHub Repository**
 
-https://github.com/debosmita-12/College-Alumni-Network
 
 ---
 
